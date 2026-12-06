@@ -1,5 +1,12 @@
 <div align="center">
 
+<!-- Animated Cyber-Red Terminal Profile Scan Card -->
+<a href="https://umindudinal.vercel.app/" target="_blank">
+  <img src="./profile-scan.svg" alt="Umindu Dinal — Cyber-Red Profile Scan" width="100%" />
+</a>
+
+<br/>
+
 <!-- Dynamic Terminal Tagline -->
 <a href="https://umindudinal.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=3200&pause=1000&color=FF6B6B&center=true&vCenter=true&width=760&lines=Full-Stack+%26+Mobile+Developer+%7C+NDT+in+IT+%40+ITUM;Engineering+MERN+%26+Spring+Boot+Production+Backends;REST+APIs+%C2%B7+Relational+%26+NoSQL+Databases+%C2%B7+Flutter+%26+AI;Actively+Seeking+Software+Engineering+Internships" alt="Typing SVG" />
@@ -20,29 +27,14 @@
   </a>
   <img src="https://komarev.com/ghpvc/?username=umindudinal&label=PROFILE_VIEWS&color=B42020&style=for-the-badge&labelColor=0e0202" alt="Profile Views" />
 </p>
-<br/>
+
+</div>
 
 <p align="center">
   <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
 
-<br/>
-
-<!-- Top Cyber-Red HUD Command Bar -->
-<img src="./assets/hud-header.svg" alt="Umindu Dinal // DEV_OS HUD" width="100%" />
-
-<br/><br/>
-
-<!-- Animated Cyber-Red Terminal Profile Scan Card -->
-<a href="https://umindudinal.vercel.app/" target="_blank">
-  <img src="./profile-scan.svg" alt="Umindu Dinal — Cyber-Red Profile Scan" width="100%" />
-</a>
-
-<br/>
-
-</div>
-
- ## >_$ whoami
+## `>_ $ whoami`
 
 ```yaml
 name:      "Umindu Dinal"
@@ -71,7 +63,7 @@ I design and build end-to-end **web platforms**, **cross-platform mobile apps**,
   <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
 
-## ⚡ System Architecture & Engineering Stack
+## `⚡ System Architecture & Engineering Stack`
 
 <p align="center">
   <img src="./assets/stack-hud.svg" alt="End-to-End Engineering Pipeline" width="100%" />
@@ -102,7 +94,7 @@ I design and build end-to-end **web platforms**, **cross-platform mobile apps**,
   <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
 
-## 🚀 Featured Engineering Projects
+## `🚀 Featured Engineering Projects`
 
 <table>
   <tr>
@@ -161,13 +153,13 @@ I design and build end-to-end **web platforms**, **cross-platform mobile apps**,
   <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
 
-## 📊 GitHub Telemetry & Activity
+## `📊 GitHub Telemetry & Activity`
 
 <div align="center">
 
 <p>
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=umindudinal&show_icons=true&bg_color=0e0202&border_color=B42020&title_color=ff6b6b&icon_color=e63939&text_color=ffd0d0&rank_icon=github" alt="Umindu's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=umindudinal&layout=compact&bg_color=0e0202&border_color=B42020&title_color=ff6b6b&text_color=ffd0d0" alt="Top Languages" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=umindudinal&show_icons=true&bg_color=0e0202&border_color=B42020&title_color=ff6b6b&icon_color=e63939&text_color=ffd0d0&rank_icon=github" alt="Umindu's GitHub Stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=umindudinal&layout=compact&bg_color=0e0202&border_color=B42020&title_color=ff6b6b&text_color=ffd0d0" alt="Top Languages" />
 </p>
 
 <p>
@@ -175,7 +167,7 @@ I design and build end-to-end **web platforms**, **cross-platform mobile apps**,
 </p>
 
 <p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=umindudinal&bg_color=0e0202&color=ffd0d0&line=B42020&point=ff6b6b&area=true&area_color=B42020&custom_title=Contribution%20Activity%20Graph" alt="Contribution Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=umindudinal&theme=2077" alt="GitHub Contribution Summary" />
 </p>
 
 </div>
@@ -184,7 +176,7 @@ I design and build end-to-end **web platforms**, **cross-platform mobile apps**,
   <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
 
-## 📡 Connect & Collaborate
+## `📡 Connect & Collaborate`
 
 <div align="center">
 
