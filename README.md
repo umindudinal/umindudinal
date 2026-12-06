@@ -39,7 +39,7 @@
   <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
 
-## `>_ $ whoami`
+ ## >_$ whoami
 
 ```yaml
 name:      "Umindu Dinal"
@@ -68,7 +68,7 @@ I design and build end-to-end **web platforms**, **cross-platform mobile apps**,
   <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
 
-## `⚡ System Architecture & Engineering Stack`
+## ⚡ System Architecture & Engineering Stack
 
 <p align="center">
   <img src="./assets/stack-hud.svg" alt="End-to-End Engineering Pipeline" width="100%" />
@@ -99,7 +99,7 @@ I design and build end-to-end **web platforms**, **cross-platform mobile apps**,
   <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
 
-## `🚀 Featured Engineering Projects`
+## 🚀 Featured Engineering Projects
 
 <table>
   <tr>
@@ -158,7 +158,7 @@ I design and build end-to-end **web platforms**, **cross-platform mobile apps**,
   <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
 
-## `📊 GitHub Telemetry & Activity`
+## 📊 GitHub Telemetry & Activity
 
 <div align="center">
 
@@ -181,7 +181,7 @@ I design and build end-to-end **web platforms**, **cross-platform mobile apps**,
   <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
 
-## `📡 Connect & Collaborate`
+## 📡 Connect & Collaborate
 
 <div align="center">
 
