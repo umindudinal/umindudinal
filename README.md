@@ -1,17 +1,5 @@
 <div align="center">
 
-<!-- Top Cyber-Red HUD Command Bar -->
-<img src="./assets/hud-header.svg" alt="Umindu Dinal // DEV_OS HUD" width="100%" />
-
-<br/><br/>
-
-<!-- Animated Cyber-Red Terminal Profile Scan Card -->
-<a href="https://umindudinal.vercel.app/" target="_blank">
-  <img src="./profile-scan.svg" alt="Umindu Dinal — Cyber-Red Profile Scan" width="100%" />
-</a>
-
-<br/>
-
 <!-- Dynamic Terminal Tagline -->
 <a href="https://umindudinal.vercel.app/">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=3200&pause=1000&color=FF6B6B&center=true&vCenter=true&width=760&lines=Full-Stack+%26+Mobile+Developer+%7C+NDT+in+IT+%40+ITUM;Engineering+MERN+%26+Spring+Boot+Production+Backends;REST+APIs+%C2%B7+Relational+%26+NoSQL+Databases+%C2%B7+Flutter+%26+AI;Actively+Seeking+Software+Engineering+Internships" alt="Typing SVG" />
@@ -32,12 +20,27 @@
   </a>
   <img src="https://komarev.com/ghpvc/?username=umindudinal&label=PROFILE_VIEWS&color=B42020&style=for-the-badge&labelColor=0e0202" alt="Profile Views" />
 </p>
-
-</div>
+<br/>
 
 <p align="center">
   <img src="./assets/divider.svg" alt="divider" width="100%" />
 </p>
+
+<br/>
+
+<!-- Top Cyber-Red HUD Command Bar -->
+<img src="./assets/hud-header.svg" alt="Umindu Dinal // DEV_OS HUD" width="100%" />
+
+<br/><br/>
+
+<!-- Animated Cyber-Red Terminal Profile Scan Card -->
+<a href="https://umindudinal.vercel.app/" target="_blank">
+  <img src="./profile-scan.svg" alt="Umindu Dinal — Cyber-Red Profile Scan" width="100%" />
+</a>
+
+<br/>
+
+</div>
 
  ## >_$ whoami
 
