@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="236" viewBox="0 0 980 236" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace">
+  <defs>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#170404"/>
+      <stop offset="100%" stop-color="#0b0202"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Terminal Frame -->
+  <rect x="1" y="1" width="978" height="234" rx="14" fill="#0e0202" stroke="#B42020" stroke-width="1.6"/>
+  <text x="24" y="28" font-size="11" font-weight="700" fill="#a64b4b" letter-spacing="1.2">SYSTEM.ARCHITECTURE // END-TO-END ENGINEERING PIPELINE</text>
+  <text x="956" y="28" text-anchor="end" font-size="11" font-weight="700" fill="#e63939" letter-spacing="1">ACTIVE_NODES: 04</text>
+  <line x1="1" y1="40" x2="979" y2="40" stroke="#B42020" stroke-opacity="0.4"/>
+
+  <!-- Animated Connector Lines Between Nodes -->
+  <line x1="238" y1="136" x2="262" y2="136" stroke="#B42020" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="478" y1="136" x2="502" y2="136" stroke="#B42020" stroke-width="2" stroke-dasharray="4 3"/>
+  <line x1="718" y1="136" x2="742" y2="136" stroke="#B42020" stroke-width="2" stroke-dasharray="4 3"/>
+
+  <!-- Traveling Signal Packets -->
+  <circle cx="238" cy="136" r="3.5" fill="#ffd0d0">
+    <animate attributeName="cx" values="238;262" dur="1.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="478" cy="136" r="3.5" fill="#ffd0d0">
+    <animate attributeName="cx" values="478;502" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="1.2s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="718" cy="136" r="3.5" fill="#ffd0d0">
+    <animate attributeName="cx" values="718;742" dur="1.2s" begin="0.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;0" dur="1.2s" begin="0.8s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 1: Client & Mobile -->
+  <rect x="22" y="58" width="216" height="156" rx="10" fill="url(#cardGrad)" stroke="#B42020" stroke-opacity="0.8"/>
+  <text x="36" y="80" font-size="10" font-weight="700" fill="#a64b4b" letter-spacing="1">01 // CLIENT_LAYER</text>
+  <text x="36" y="102" font-size="14" font-weight="700" fill="#ff6b6b">Frontend &amp; Mobile</text>
+  <line x1="36" y1="112" x2="222" y2="112" stroke="#B42020" stroke-opacity="0.3"/>
+  <text x="36" y="134" font-size="12" fill="#ffd0d0">▸ React · HTML5 · CSS3</text>
+  <text x="36" y="156" font-size="12" fill="#ffd0d0">▸ Flutter · Dart</text>
+  <text x="36" y="178" font-size="12" fill="#ffd0d0">▸ Streamlit · CustomTk</text>
+  <text x="36" y="200" font-size="11" fill="#a64b4b">Responsive UI &amp; GIS UX</text>
+
+  <!-- Node 2: Backend & APIs -->
+  <rect x="262" y="58" width="216" height="156" rx="10" fill="url(#cardGrad)" stroke="#B42020" stroke-opacity="0.8"/>
+  <text x="276" y="80" font-size="10" font-weight="700" fill="#a64b4b" letter-spacing="1">02 // SERVICE_LAYER</text>
+  <text x="276" y="102" font-size="14" font-weight="700" fill="#ff6b6b">APIs &amp; Backend</text>
+  <line x1="276" y1="112" x2="462" y2="112" stroke="#B42020" stroke-opacity="0.3"/>
+  <text x="276" y="134" font-size="12" fill="#ffd0d0">▸ Node.js · Express</text>
+  <text x="276" y="156" font-size="12" fill="#ffd0d0">▸ Java · Spring Boot 3</text>
+  <text x="276" y="178" font-size="12" fill="#ffd0d0">▸ RESTful Architecture</text>
+  <text x="276" y="200" font-size="11" fill="#a64b4b">Clean Layered Services</text>
+
+  <!-- Node 3: Data & Persistence -->
+  <rect x="502" y="58" width="216" height="156" rx="10" fill="url(#cardGrad)" stroke="#B42020" stroke-opacity="0.8"/>
+  <text x="516" y="80" font-size="10" font-weight="700" fill="#a64b4b" letter-spacing="1">03 // DATA_LAYER</text>
+  <text x="516" y="102" font-size="14" font-weight="700" fill="#ff6b6b">Database Systems</text>
+  <line x1="516" y1="112" x2="702" y2="112" stroke="#B42020" stroke-opacity="0.3"/>
+  <text x="516" y="134" font-size="12" fill="#ffd0d0">▸ MySQL · PostgreSQL</text>
+  <text x="516" y="156" font-size="12" fill="#ffd0d0">▸ MongoDB · SQLite</text>
+  <text x="516" y="178" font-size="12" fill="#ffd0d0">▸ Spring Data JPA</text>
+  <text x="516" y="200" font-size="11" fill="#a64b4b">Schema &amp; Query Design</text>
+
+  <!-- Node 4: AI & Systems -->
+  <rect x="742" y="58" width="216" height="156" rx="10" fill="url(#cardGrad)" stroke="#B42020" stroke-opacity="0.8"/>
+  <text x="756" y="80" font-size="10" font-weight="700" fill="#a64b4b" letter-spacing="1">04 // INTELLIGENCE</text>
+  <text x="756" y="102" font-size="14" font-weight="700" fill="#ff6b6b">AI &amp; Embedded</text>
+  <line x1="756" y1="112" x2="942" y2="112" stroke="#B42020" stroke-opacity="0.3"/>
+  <text x="756" y="134" font-size="12" fill="#ffd0d0">▸ Python · YOLOv8</text>
+  <text x="756" y="156" font-size="12" fill="#ffd0d0">▸ EasyOCR · ANPR</text>
+  <text x="756" y="178" font-size="12" fill="#ffd0d0">▸ Embedded C · ATmega32</text>
+  <text x="756" y="200" font-size="11" fill="#a64b4b">Real-Time Edge Systems</text>
+</svg>
